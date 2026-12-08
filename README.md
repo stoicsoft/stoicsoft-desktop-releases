@@ -30,17 +30,17 @@ StoicSoft is the free hub app for the StoicSoft desktop apps. It installs, updat
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.7.0](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/tag/v1.7.0)**, released December 5, 2026.
+**Latest: [v1.7.1](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/tag/v1.7.1)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`StoicSoft_1.7.0_aarch64.dmg`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_aarch64.dmg) | 7 MB |
-| macOS, Intel | [`StoicSoft_1.7.0_x64.dmg`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_x64.dmg) | 8 MB |
-| Windows on Arm, installer | [`StoicSoft_1.7.0_arm64-setup.exe`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_arm64-setup.exe) | 5 MB |
-| Windows installer | [`StoicSoft_1.7.0_x64-setup.exe`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_x64-setup.exe) | 6 MB |
-| Windows, MSI (managed installs) | [`StoicSoft_1.7.0_x64_en-US.msi`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_x64_en-US.msi) | 7 MB |
-| Linux, AppImage | [`StoicSoft_1.7.0_amd64.AppImage`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_amd64.AppImage) | 86 MB |
-| Linux, Debian and Ubuntu (.deb) | [`StoicSoft_1.7.0_amd64.deb`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.0/StoicSoft_1.7.0_amd64.deb) | 8 MB |
+| macOS, Apple silicon | [`StoicSoft_1.7.1_aarch64.dmg`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_aarch64.dmg) | 7 MB |
+| macOS, Intel | [`StoicSoft_1.7.1_x64.dmg`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_x64.dmg) | 8 MB |
+| Windows on Arm, installer | [`StoicSoft_1.7.1_arm64-setup.exe`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_arm64-setup.exe) | 5 MB |
+| Windows installer | [`StoicSoft_1.7.1_x64-setup.exe`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_x64-setup.exe) | 6 MB |
+| Windows, MSI (managed installs) | [`StoicSoft_1.7.1_x64_en-US.msi`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_x64_en-US.msi) | 7 MB |
+| Linux, AppImage | [`StoicSoft_1.7.1_amd64.AppImage`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_amd64.AppImage) | 86 MB |
+| Linux, Debian and Ubuntu (.deb) | [`StoicSoft_1.7.1_amd64.deb`](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/download/v1.7.1/StoicSoft_1.7.1_amd64.deb) | 8 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; the Mac builds are signed and notarized by Apple. On Windows, use `x64-setup.exe`, or `arm64-setup.exe` on an Arm PC; the `.msi` is for managed installs. The Windows installer isn't code-signed yet, so SmartScreen may warn the first time: choose **More info**, then **Run anyway**. On Linux, make the AppImage executable (`chmod +x`) before you open it, or install the `.deb` on Debian and Ubuntu. The `.app.tar.gz` files are what the in-app updater downloads. The same builds are on [stoicsoft.com/desktop](https://stoicsoft.com/desktop).
@@ -48,20 +48,12 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; t
 Older versions are on the [Releases](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.7.0
+## What's new in 1.7.1
 
-- **StoicSoft updates itself when you quit it.** A new version downloads in the background, also while StoicSoft runs with its window closed, and installs when you quit. The update popup, the sidebar and Settings → About say when it is ready, and **Restart to update** installs it at once.
-- **Download updates automatically,** in Settings → About, is on. Turn it off to download updates only when you click **Install and restart**. Where an update would ask for an administrator password, it still waits for that button.
-- **Buy for up to 20 devices.** You can buy an app or a bundle for up to 20 devices, and StoicSoft All Access is offered. These came with 1.6.0, which was not released on its own.
-- **Your apps' updates wait for them to close.** An update of a StoicSoft app that is open waits until you close it, and StoicSoft's own updates get a popup.
-- **A new program file name.** The app's program file is now `stoicsoft-desktop`; nothing you set up needs changing. On Windows, a taskbar pin made for 1.5.4 or earlier and the open app stay one button.
+- **Settings → Agents finds OpenCode 2 installed as `opencode2`.** OpenCode 2's beta from npm installs only an `opencode2` command, and StoicSoft looked only for `opencode`.
+- **OpenCode 2's beta counts as OpenCode 2.** The beta reports its version as 0.0.0.
 
-Recent releases:
-
-- **1.5.4:** Settings → Agents shows the coding agents on this computer, with Switch agent and Back up my agents. The MCP entry agents use is now `stoicsoft_desktop`, and existing entries move over by themselves.
-- **1.4.0:** StoicSoft for Linux, as an AppImage and a `.deb`.
-
-[Full release notes](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/tag/v1.7.0)
+[Full release notes](https://github.com/stoicsoft/stoicsoft-desktop-releases/releases/tag/v1.7.1)
 <!-- /release:notes -->
 
 ## Features
